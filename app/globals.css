@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.cell-water {
+  background: #4a90e2;
+  border: 1px solid #357abd;
+}
+
+.cell-ship {
+  background: #7f8c8d;
+  border: 1px solid #5a6c7d;
+}
+
+.cell-hit {
+  background: #e74c3c;
+  border: 1px solid #c0392b;
+}
+
+.cell-miss {
+  background: #ecf0f1;
+  border: 1px solid #bdc3c7;
+}
+
+.cell-sunk {
+  background: #8e44ad;
+  border: 1px solid #7d3c98;
+}
